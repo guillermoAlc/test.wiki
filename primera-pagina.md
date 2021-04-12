@@ -22,7 +22,7 @@
         
         </ul>
     
-    <li><h3>Elementos en línea:<h3></li><br>
+    <li><h3>Elementos en línea:</h3></li><br>
 	
     
       	<ul style="list-style-type:circle;">
