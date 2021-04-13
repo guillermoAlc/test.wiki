@@ -3,6 +3,24 @@
 <html>
 <head>
 <title>Page Title</title>
+
+<style>
+table, th, td {
+  border: 1px solid black;
+ 
+}
+th, td {
+  padding: 5px;
+  text-align: left;    
+}
+#recreo{
+
+	text-align: center;
+}
+tr:nth-child(even), th {
+  background-color: #dddddd;
+}
+</style>
 </head>
 <body>
 
@@ -27,11 +45,8 @@
 <tfoot>
 	<tr>
 		<td>12:00</td>
-        <td>RECREO</td>
-       	<td>RECREO</td>
-        <td>RECREO</td>
-       	<td>RECREO</td>
-        <td>RECREO</td>
+        <td id="recreo" colspan="5">RECREO</td>
+       
 	</tr>
 </tfoot>
 
@@ -77,4 +92,6 @@
 
 </body>
 </html>
+
+
 ```
