@@ -5,21 +5,35 @@
 <title>Page Title</title>
 
 <style>
+
+.horario {background-color: grey;
+color:  white;
+text-align:center;}
+
 table, th, td {
   border: 1px solid black;
  
 }
+
+th {
+	background-color: grey;
+ 	color:white;    
+}
+
 th, td {
-  padding: 5px;
+  padding: 15px;
   text-align: left;    
 }
-#recreo{
 
+#recreo{
+	background-color:Lavender;
 	text-align: center;
 }
-tr:nth-child(even), th {
+
+tr:nth-child(even){
   background-color: #dddddd;
 }
+
 </style>
 </head>
 <body>
@@ -44,7 +58,7 @@ tr:nth-child(even), th {
 
 <tfoot>
 	<tr>
-		<td>12:00</td>
+		<td class="horario">12:00</td>
         <td id="recreo" colspan="5">RECREO</td>
        
 	</tr>
@@ -52,7 +66,7 @@ tr:nth-child(even), th {
 
 <tbody>
 	<tr>
-    	<td>9:00</td>
+    	<td class="horario">9:00</td>
 		<td>Lengua</td>
         <td>Sociales</td>
         <td>E.Fisica</td>
@@ -60,7 +74,7 @@ tr:nth-child(even), th {
         <td>Lengua</td>
 	</tr>
     <tr>
-		<td>9:45</td>
+		<td class="horario">9:45</td>
         <td>Naturales</td>
         <td>Lengua</td>
         <td>Lengua</td>
@@ -68,7 +82,7 @@ tr:nth-child(even), th {
         <td>Naturales</td>
 	</tr>
     <tr>
-		<td>10:30</td>
+		<td class="horario">10:30</td>
         <td>E.Fisica</td>
         <td>Inglés</td>
         <td>Lengua</td>
@@ -76,7 +90,7 @@ tr:nth-child(even), th {
         <td>Mates</td>
 	</tr>
     <tr>
-		<td>11:15</td>
+		<td class="horario">11:15</td>
         <td>Inglés</td>
         <td>Plástica</td>
         <td>Naturales</td>
