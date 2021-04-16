@@ -27,4 +27,7 @@ https://fundacionesplai.org/blog/formacion-2/fundacion-esplai-y-microsoft-juntos
 
 [https://www.becas-santander.com/es/program/tech-data-analytics-ubiqum](https://www.becas-santander.com/es/program/tech-data-analytics-ubiqum)  
 
+### Otros
 
+[CSS](http://www.csszengarden.com/)
+[generador css](https://html-css-js.com/css/generator/)
