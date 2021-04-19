@@ -29,6 +29,6 @@ https://fundacionesplai.org/blog/formacion-2/fundacion-esplai-y-microsoft-juntos
 
 ### Otros
 
-[CSS](http://www.csszengarden.com/)  
+[CSS Zen Garden](http://www.csszengarden.com/)  
 [generador css](https://html-css-js.com/css/generator/)  
 [Caracteres especiales](https://html-css-js.com/html/character-codes/)
