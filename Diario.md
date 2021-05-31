@@ -1,4 +1,4 @@
-###31/05
+### 31/05
 
 https://www.eventbrite.es/e/entradas-ai-tech-learning-curso-de-desarrollo-agil-5a-edicion-151778007105
 
